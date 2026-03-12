@@ -1,0 +1,17 @@
+{
+  "feature_cols": [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_24",
+    "lag_48",
+    "rolling_6h",
+    "rolling_24h"
+  ],
+  "mae": 4.782801559628958,
+  "train_size": 594,
+  "test_size": 149
+}
